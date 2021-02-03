@@ -1,1 +1,2 @@
 - [기능 명세서](https://docs.google.com/spreadsheets/d/1w4K0Cb-mGWx1GUeAWX19zvp4tZKg2vTnCtTsiSzFKys/edit#gid=0)
+- [Ground Rules](https://github.com/iStudyiOS/SimpleDiary_C/wiki/Ground-Rules)
